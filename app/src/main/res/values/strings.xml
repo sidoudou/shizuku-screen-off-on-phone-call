@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Off On Call</string>
+    <string name="app_description">Автоматически выключает экран во время активного звонка. Полезно если сломан датчик приближения.</string>
+
+    <!-- Labels -->
+    <string name="label_shizuku_status">Статус Shizuku</string>
+    <string name="label_phone_permission">Разрешение на звонки</string>
+    <string name="label_service_status">Статус сервиса</string>
+    <string name="label_call_monitoring">Мониторинг звонков</string>
+    <string name="label_test">Тестирование</string>
+
+    <!-- Status messages -->
+    <string name="status_shizuku_not_available">Shizuku не запущен или не установлен</string>
+    <string name="status_shizuku_no_permission">Требуется разрешение Shizuku</string>
+    <string name="status_shizuku_ok">Shizuku работает (%1$s, v%2$d)</string>
+    <string name="status_permission_granted">Разрешение получено</string>
+    <string name="status_permission_required">Требуется разрешение</string>
+    <string name="status_service_connected">Сервис подключен</string>
+    <string name="status_service_not_connected">Сервис не подключен</string>
+    <string name="status_monitoring_active">Мониторинг активен</string>
+    <string name="status_monitoring_inactive">Мониторинг неактивен</string>
+
+    <!-- Buttons -->
+    <string name="btn_request_shizuku_permission">Запросить разрешение Shizuku</string>
+    <string name="btn_open_shizuku">Открыть Shizuku</string>
+    <string name="btn_request_phone_permission">Запросить разрешение</string>
+    <string name="btn_bind_service">Подключить сервис</string>
+    <string name="btn_start_monitoring">Включить мониторинг</string>
+    <string name="btn_stop_monitoring">Выключить мониторинг</string>
+    <string name="btn_test_screen_off">Тест: выключить экран</string>
+
+    <!-- Test section -->
+    <string name="test_description">Нажмите кнопку чтобы проверить выключение экрана</string>
+
+    <!-- Toast messages -->
+    <string name="shizuku_permission_required">Сначала получите разрешение Shizuku</string>
+    <string name="phone_permission_required">Требуется разрешение на чтение состояния телефона</string>
+    <string name="shizuku_permission_granted">Разрешение Shizuku получено</string>
+    <string name="shizuku_permission_denied">Разрешение Shizuku отклонено</string>
+    <string name="service_connected">Сервис подключен</string>
+    <string name="monitoring_started">Мониторинг звонков запущен</string>
+    <string name="monitoring_stopped">Мониторинг звонков остановлен</string>
+    <string name="turning_screen_off">Выключаем экран через 1 секунду…</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Мониторинг звонков</string>
+    <string name="notification_channel_description">Уведомление о работе мониторинга звонков</string>
+    <string name="notification_title">Screen Off On Call</string>
+    <string name="notification_text">Мониторинг звонков активен</string>
+</resources>
